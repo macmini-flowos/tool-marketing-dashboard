@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+:root {
+  --font-noto-sans-kr: "Noto Sans KR", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-noto-sans-kr), sans-serif;
+}
